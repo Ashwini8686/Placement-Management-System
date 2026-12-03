@@ -1,0 +1,8 @@
+COMPANY MANAGEMENT MODULE
+
+Company ID: C001
+Company Name: TechNova Solutions
+Industry: Information Technology
+Job Role: Software Development Engineer
+Minimum CGPA: 7.5
+Job Status: Active
