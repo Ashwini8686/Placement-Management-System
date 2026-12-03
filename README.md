@@ -1,5 +1,5 @@
 # College Placement Management System
-
+Student Module: student registration, profile setup, and eligibility.
 A centralized platform for managing student profiles, company registrations,
 job postings, placement applications, and eligibility verification.
 
