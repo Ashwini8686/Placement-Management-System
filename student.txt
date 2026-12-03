@@ -6,3 +6,4 @@ Department: Computer Science and Engineering
 Year: Third Year
 CGPA: 8.5
 Eligibility Status: Pending Verification
+Profile check: verified college roll number.
