@@ -1,0 +1,8 @@
+PLACEMENT APPLICATION MODULE
+
+Application ID: APP001
+Student ID: DS001
+Company ID: C001
+Job Role: Software Development Engineer
+Application Status: Submitted
+Eligibility: Pending Verification
