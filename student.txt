@@ -7,3 +7,4 @@ Year: Third Year
 CGPA: 8.5
 Eligibility Status: Pending Verification
 Profile check: verified college roll number.
+Profile section: added technical skills field.
