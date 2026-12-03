@@ -7,3 +7,4 @@ Job Role: Software Development Engineer
 Minimum CGPA: 7.5
 Job Status: Active
 Job filter: added CTC and location criteria.
+Interview schedule: added round metadata.
