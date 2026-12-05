@@ -1,0 +1,10 @@
+PROJECT DEVELOPMENT NOTES
+
+1. Verify student academic information.
+2. Maintain company and job posting records.
+3. Validate student eligibility before applications.
+4. Track placement application status.
+5. Maintain accurate project history using Git.
+Temporary unstaged note
+Staged change to unstage
+Practice step 1
