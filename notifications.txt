@@ -1,1 +1,2 @@
 Email and SMS placement alerts enabled.
+Added interview slot reminder note.

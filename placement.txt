@@ -4,3 +4,4 @@ Job Role: Software Development Engineer
 Application Status: Submitted
 Eligibility: Pending Verification
 Form fix: resolved branch dropdown selection defect.
+Updated placement guidelines for 2026-27.
